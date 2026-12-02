@@ -1,8 +1,8 @@
-= FTUS NAV Approval Audit -- 2026-11-30
+= FTUS NAV Approval Audit -- 2026-12-01
 FT Capital Pty Limited
-2026-11-30
-:description: NAV approval workflow audit record for FTUS 2026-11-30 (public)
-== Run 1: 2026-12-01T09:06:52 -- COMPLETE
+2026-12-01
+:description: NAV approval workflow audit record for FTUS 2026-12-01 (public)
+== Run 1: 2026-12-02T07:35:09 -- COMPLETE
 
 === Parameters
 
@@ -10,7 +10,7 @@ FT Capital Pty Limited
 |===
 |Parameter |Value
 
-|NAV date |2026-11-30
+|NAV date |2026-12-01
 |Class |FTUS
 |Chart rebase date |2026-04-07
 |ISIN |AU60ETL93373
@@ -42,4 +42,4 @@ FT Capital Pty Limited
 |18 |Export unit transactions (optional, manual download) |Skipped -- no --unit-transactions-file given
 |===
 
-_Generated: 2026-12-01T09:06:52_
+_Generated: 2026-12-02T07:35:09_
