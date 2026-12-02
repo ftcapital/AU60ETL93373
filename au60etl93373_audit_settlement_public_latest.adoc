@@ -1,8 +1,8 @@
-= FTUS Daily Settlement Audit -- 2026-11-30
+= FTUS Daily Settlement Audit -- 2026-12-01
 FT Capital Pty Limited
-2026-11-30
-:description: Settlement audit record for FTUS 2026-11-30
-== Run 1: 2026-12-01T04:09:37 -- COMPLETE
+2026-12-01
+:description: Settlement audit record for FTUS 2026-12-01
+== Run 1: 2026-12-02T03:44:25 -- FAILED at step 13
 
 === Parameters
 
@@ -10,11 +10,11 @@ FT Capital Pty Limited
 |===
 |Parameter |Value
 
-|Settlement date |2026-11-30
+|Settlement date |2026-12-01
 |CME settlement day |Yes
-|AUD/USD NY1700 (BFIX NY1700) |0.6614
-|AUD/USD LN1600 (BFIX LN1600) |0.6615
-|Benchmark |ES1 ESZ6 = 7351
+|AUD/USD NY1700 (BFIX NY1700) |0.6625
+|AUD/USD LN1600 (BFIX LN1600) |0.6638
+|Benchmark |ES1 ESZ6 = 7415.25
 |Fund / Class |FTUS / FTUS
 |===
 
@@ -24,26 +24,26 @@ FT Capital Pty Limited
 |===
 |Step |Description |Status
 
-|1 |AUD/USD NY1700 0.6614 (BFIX NY1700) |OK
-|2 |AUD/USD LN1600 0.6615 (BFIX LN1600) |OK
+|1 |AUD/USD NY1700 0.6625 (BFIX NY1700) |OK
+|2 |AUD/USD LN1600 0.6638 (BFIX LN1600) |OK
 |3 |FCM trade confirm report import |OK
 |4 |FCM interest report import |OK
 |5 |FCM statement archive |OK
 |6 |Portfolio settlements |OK
-|7 |Benchmark ES1 ESZ6 = 7351 |OK
+|7 |Benchmark ES1 ESZ6 = 7415.25 |OK
 |8 |Generate portfolio trades report |OK
 |9 |Generate portfolio settlement report |OK
 |10 |Generate PCF report |OK
 |11 |Generate MPI report |OK
 |12 |MPI published to https://github.com/ftcapital/AU60ETL93373 |OK
-|13 |Apex daily email sent |OK
-|14 |Send PCF to Solactive |OK
-|15 |Indicative NAV report sent |OK
-|16 |Export unit transactions (optional, manual download) |Skipped -- no --unit-transactions-file given
+|13 |Apex daily email sent |Failed
+|14 |Send PCF to Solactive |Not run
+|15 |Indicative NAV report sent |Not run
+|16 |Export unit transactions (optional, manual download) |Not run
 |===
 
 === Output
 
 * au60etl93373_mpi_latest.csv -- published to https://github.com/ftcapital/AU60ETL93373
 
-_Generated: 2026-12-01T04:09:37_
+_Generated: 2026-12-02T03:44:25_
