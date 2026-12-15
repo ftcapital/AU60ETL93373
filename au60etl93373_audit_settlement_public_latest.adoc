@@ -2,7 +2,7 @@
 FT Capital Pty Limited
 2026-12-14
 :description: Settlement audit record for FTUS 2026-12-14
-== Run 1: 2026-12-15T03:21:13 -- FAILED at step 4
+== Run 2: 2026-12-15T03:25:02 -- FAILED at step 4
 
 === Parameters
 
@@ -47,4 +47,4 @@ FT Capital Pty Limited
 
 * au60etl93373_mpi_latest.csv -- published to https://github.com/ftcapital/AU60ETL93373
 
-_Generated: 2026-12-15T03:21:13_
+_Generated: 2026-12-15T03:25:02_
