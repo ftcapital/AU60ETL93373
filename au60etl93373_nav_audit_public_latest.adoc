@@ -2,7 +2,7 @@
 FT Capital Pty Limited
 2026-12-16
 :description: NAV approval workflow audit record for FTUS 2026-12-16 (public)
-== Run 1: 2026-12-17T06:53:24 -- FAILED at step 1
+== Run 2: 2026-12-17T08:13:45 -- FAILED at step 1
 
 === Parameters
 
@@ -42,4 +42,4 @@ FT Capital Pty Limited
 |18 |Export unit transactions (optional, manual download) |Not run
 |===
 
-_Generated: 2026-12-17T06:53:24_
+_Generated: 2026-12-17T08:13:45_
