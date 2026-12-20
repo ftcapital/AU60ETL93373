@@ -2,7 +2,7 @@
 FT Capital Pty Limited
 2026-12-18
 :description: Settlement audit record for FTUS 2026-12-18
-== Run 1: 2026-12-18T22:48:14 -- PAUSED -- IBKR data not yet available, resume with --resume-from-step 4
+== Run 2: 2026-12-20T21:00:06 -- FAILED at step 4
 
 === Parameters
 
@@ -27,16 +27,16 @@ FT Capital Pty Limited
 |1 |AUD/USD NY1700 0.6461 (BFIX NY1700) |OK
 |2 |AUD/USD LN1600 0.6464 (BFIX LN1600) |OK
 |3 |FCM trade confirm report import |OK
-|4 |FCM interest report import |Not yet available -- resume with --resume-from-step 4
-|5 |FCM statement archive |Not run
-|6 |Statement review email |Not run
-|7 |Portfolio settlements |Not run
-|8 |Benchmark ES1 ESH7 =  |Not run
-|9 |Generate portfolio trades report |Not run
-|10 |Generate portfolio settlement report |Not run
-|11 |Generate PCF report |Not run
-|12 |Generate MPI report |Not run
-|13 |MPI published to https://github.com/ftcapital/AU60ETL93373 |Not run
+|4 |Generate MPI report |Failed
+|5 |MPI published to https://github.com/ftcapital/AU60ETL93373 |Not run
+|6 |FCM interest report import |Not run
+|7 |FCM statement archive |Not run
+|8 |Statement review email |Not run
+|9 |Portfolio settlements |Not run
+|10 |Benchmark ES1 ESH7 =  |Not run
+|11 |Generate portfolio trades report |Not run
+|12 |Generate portfolio settlement report |Not run
+|13 |Generate PCF report |Not run
 |14 |Apex daily email sent |Not run
 |15 |Send PCF to Solactive |Not run
 |16 |Indicative NAV report sent |Not run
@@ -47,4 +47,4 @@ FT Capital Pty Limited
 
 * au60etl93373_mpi_latest.csv -- published to https://github.com/ftcapital/AU60ETL93373
 
-_Generated: 2026-12-18T22:48:14_
+_Generated: 2026-12-20T21:00:06_
