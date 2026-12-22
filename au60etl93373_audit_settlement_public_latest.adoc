@@ -2,7 +2,7 @@
 FT Capital Pty Limited
 2026-12-21
 :description: Settlement audit record for FTUS 2026-12-21
-== Run 4: 2026-12-22T05:30:51 -- FAILED at step 6
+== Run 5: 2026-12-22T06:10:33 -- COMPLETE
 
 === Parameters
 
@@ -14,7 +14,7 @@ FT Capital Pty Limited
 |CME settlement day |Yes
 |AUD/USD NY1700 (BFIX NY1700) |0.6491
 |AUD/USD LN1600 (BFIX LN1600) |0.6490
-|Benchmark |ES1 ESH7 = 
+|Benchmark |ES1 ESH7 = 7414.75
 |Fund / Class |FTUS / FTUS
 |===
 
@@ -29,22 +29,22 @@ FT Capital Pty Limited
 |3 |FCM trade confirm report import |OK
 |4 |Generate MPI report |OK
 |5 |MPI published to https://github.com/ftcapital/AU60ETL93373 |OK
-|6 |FCM interest report import |Failed
-|7 |FCM statement archive |Not run
-|8 |Statement review email |Not run
-|9 |Portfolio settlements |Not run
-|10 |Benchmark ES1 ESH7 =  |Not run
-|11 |Generate portfolio trades report |Not run
-|12 |Generate portfolio settlement report |Not run
-|13 |Generate PCF report |Not run
-|14 |Apex daily email sent |Not run
-|15 |Send PCF to Solactive |Not run
-|16 |Indicative NAV report sent |Not run
-|17 |Export unit transactions (optional, manual download) |Not run
+|6 |FCM interest report import |OK
+|7 |FCM statement archive |OK
+|8 |Statement review email |OK
+|9 |Portfolio settlements |OK
+|10 |Benchmark ES1 ESH7 = 7414.75 |OK
+|11 |Generate portfolio trades report |OK
+|12 |Generate portfolio settlement report |OK
+|13 |Generate PCF report |OK
+|14 |Apex daily email sent |OK
+|15 |Send PCF to Solactive |OK
+|16 |Indicative NAV report sent |OK
+|17 |Export unit transactions (optional, manual download) |Skipped -- no --unit-transactions-file given
 |===
 
 === Output
 
 * au60etl93373_mpi_latest.csv -- published to https://github.com/ftcapital/AU60ETL93373
 
-_Generated: 2026-12-22T05:30:51_
+_Generated: 2026-12-22T06:10:33_
