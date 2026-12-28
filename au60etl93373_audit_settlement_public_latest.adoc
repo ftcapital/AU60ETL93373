@@ -1,8 +1,8 @@
-= FTUS Daily Settlement Audit -- 2026-12-23
+= FTUS Daily Settlement Audit -- 2026-12-24
 FT Capital Pty Limited
-2026-12-23
-:description: Settlement audit record for FTUS 2026-12-23
-== Run 1: 2026-12-24T04:50:41 -- COMPLETE
+2026-12-24
+:description: Settlement audit record for FTUS 2026-12-24
+== Run 1: 2026-12-28T11:22:40 -- COMPLETE
 
 === Parameters
 
@@ -10,11 +10,11 @@ FT Capital Pty Limited
 |===
 |Parameter |Value
 
-|Settlement date |2026-12-23
+|Settlement date |2026-12-24
 |CME settlement day |Yes
-|AUD/USD NY1700 (BFIX NY1700) |0.6506
-|AUD/USD LN1600 (BFIX LN1600) |0.6488
-|Benchmark |ES1 ESH7 = 7441.5
+|AUD/USD NY1700 (BFIX NY1700) |0.6516
+|AUD/USD LN1600 (BFIX LN1600) |0.6519
+|Benchmark |ES1 ESH7 = 7494.25
 |Fund / Class |FTUS / FTUS
 |===
 
@@ -24,8 +24,8 @@ FT Capital Pty Limited
 |===
 |Step |Description |Status
 
-|1 |AUD/USD NY1700 0.6506 (BFIX NY1700) |OK
-|2 |AUD/USD LN1600 0.6488 (BFIX LN1600) |OK
+|1 |AUD/USD NY1700 0.6516 (BFIX NY1700) |OK
+|2 |AUD/USD LN1600 0.6519 (BFIX LN1600) |OK
 |3 |FCM trade confirm report import |OK
 |4 |Generate MPI report |OK
 |5 |MPI published to https://github.com/ftcapital/AU60ETL93373 |OK
@@ -33,7 +33,7 @@ FT Capital Pty Limited
 |7 |FCM statement archive |OK
 |8 |Statement review email |OK
 |9 |Portfolio settlements |OK
-|10 |Benchmark ES1 ESH7 = 7441.5 |OK
+|10 |Benchmark ES1 ESH7 = 7494.25 |OK
 |11 |Performance fee calculation (subscription-based) |OK
 |12 |Generate portfolio trades report |OK
 |13 |Generate portfolio settlement report |OK
@@ -48,4 +48,4 @@ FT Capital Pty Limited
 
 * au60etl93373_mpi_latest.csv -- published to https://github.com/ftcapital/AU60ETL93373
 
-_Generated: 2026-12-24T04:50:41_
+_Generated: 2026-12-28T11:22:40_
